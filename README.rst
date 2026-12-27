@@ -45,7 +45,7 @@ We assume you may have enough storage space on your PC.
 
    .. code-block:: console
 
-	$ [CTAGS_EXE=<path-to-ctags>] ./codebase ctags [--ctags <path-to-ctags>] <LANGUAGE> [<PROFILE>]
+	$ [CTAGS_EXE=<path-to-ctags>] ./codebase ctags [--ctags <path-to-ctags>] [--valgrind|--perf|--gdb] <LANGUAGE> [<PROFILE>]
 
    ``codebase`` refers to the *CTAGS_EXE* environment variable to run ctags.
    ``--ctags <path-to-ctags>`` is an alternative way to specify the ctags
