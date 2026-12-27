@@ -130,4 +130,4 @@ modifying existing ``.ctags`` files.
 
 
 Let's optimize our parsers!
-Masatake YAMATO <yamato@redhat.com>
+Masatake YAMATO <masatake@gmail.com>
