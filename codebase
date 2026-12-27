@@ -417,7 +417,7 @@ cmd_ctags_help()
 	-O
 	Record tags output to a file having an automatically generated unique name.
 
-	--valgrid
+	--valgrind
 	Run ctags under valgrind command.
 
 	--perf
